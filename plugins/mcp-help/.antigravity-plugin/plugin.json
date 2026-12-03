@@ -2,6 +2,6 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "mcp-help",
   "displayName": "MCP Help",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Prefer efficient MCP tool usage, Code Mode when supported, and compact context without sacrificing correctness."
 }

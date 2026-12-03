@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Tools for using MCP and connectors efficiently.",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "mcp-help",
       "source": "./plugins/mcp-help",
       "description": "Prefer efficient MCP tool usage, Code Mode when supported, and compact context without sacrificing correctness.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "category": "productivity",
       "keywords": [
         "mcp",
