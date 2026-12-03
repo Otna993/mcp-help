@@ -1,0 +1,26 @@
+{
+  "name": "mcp-help",
+  "owner": {
+    "name": "Otna993",
+    "url": "https://github.com/Otna993"
+  },
+  "metadata": {
+    "description": "Tools for using MCP and connectors efficiently.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "mcp-help",
+      "source": "./plugins/mcp-help",
+      "description": "Prefer efficient MCP tool usage, Code Mode when supported, and compact context without sacrificing correctness.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "keywords": [
+        "mcp",
+        "connectors",
+        "code-mode",
+        "efficiency"
+      ]
+    }
+  ]
+}

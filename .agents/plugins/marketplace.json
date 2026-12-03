@@ -1,0 +1,20 @@
+{
+  "name": "mcp-help",
+  "interface": {
+    "displayName": "MCP Help"
+  },
+  "plugins": [
+    {
+      "name": "mcp-help",
+      "source": {
+        "source": "local",
+        "path": "./plugins/mcp-help"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
